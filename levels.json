@@ -1,9 +1,9 @@
 {
   "symbol": "NQ=F",
-  "generated_at": "2026-12-09T07:12-05:00",
+  "generated_at": "2026-12-09T07:39-05:00",
   "trading_date": "2026-12-09",
   "prior_session_date": "2026-12-08",
-  "last": 26446.75,
+  "last": 26446.0,
   "prior_close": 26685.25,
   "prior_day_equilibrium": 26616.62,
   "zone_vs_prior_day": "discount",
