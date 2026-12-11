@@ -1,9 +1,9 @@
 {
   "symbol": "NQ=F",
-  "generated_at": "2026-12-11T07:02-05:00",
+  "generated_at": "2026-12-11T07:29-05:00",
   "trading_date": "2026-12-11",
   "prior_session_date": "2026-12-10",
-  "last": 26177.25,
+  "last": 26139.75,
   "prior_close": 25933.75,
   "prior_day_equilibrium": 26469.75,
   "zone_vs_prior_day": "discount",
@@ -16,7 +16,7 @@
     },
     {
       "name": "Overnight high",
-      "price": 26178.5,
+      "price": 26198.75,
       "status": "unk",
       "statusText": "Session extreme"
     },
