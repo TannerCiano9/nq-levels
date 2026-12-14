@@ -1,60 +1,60 @@
 {
   "symbol": "NQ=F",
-  "generated_at": "2026-12-11T07:29-05:00",
-  "trading_date": "2026-12-11",
-  "prior_session_date": "2026-12-10",
-  "last": 26139.75,
-  "prior_close": 25933.75,
-  "prior_day_equilibrium": 26469.75,
-  "zone_vs_prior_day": "discount",
+  "generated_at": "2026-12-14T07:20-05:00",
+  "trading_date": "2026-12-14",
+  "prior_session_date": "2026-12-11",
+  "last": 26332.25,
+  "prior_close": 26322.5,
+  "prior_day_equilibrium": 26079.5,
+  "zone_vs_prior_day": "premium",
   "levels": [
     {
       "name": "Prior day high (PDH)",
-      "price": 27058.0,
-      "status": "unk",
-      "statusText": "Not reached"
+      "price": 26520.75,
+      "status": "bear",
+      "statusText": "Respected 8:05p, then taken 8:25p"
     },
     {
       "name": "Overnight high",
-      "price": 26198.75,
+      "price": 26560.0,
       "status": "unk",
       "statusText": "Session extreme"
     },
     {
       "name": "London high",
-      "price": 25901.75,
-      "status": "bear",
-      "statusText": "Respected 5:02a, then taken 5:10a"
-    },
-    {
-      "name": "Asia high",
-      "price": 26012.25,
-      "status": "bear",
-      "statusText": "Taken 5:25a"
-    },
-    {
-      "name": "Asia low",
-      "price": 25724.75,
-      "status": "bear",
-      "statusText": "Taken 3:05a"
-    },
-    {
-      "name": "London low",
-      "price": 25638.25,
+      "price": 26560.0,
       "status": "unk",
       "statusText": "Not reached"
     },
     {
+      "name": "Asia high",
+      "price": 26537.0,
+      "status": "bear",
+      "statusText": "Taken 3:05a"
+    },
+    {
+      "name": "Asia low",
+      "price": 26329.25,
+      "status": "bear",
+      "statusText": "Taken 5:25a"
+    },
+    {
+      "name": "London low",
+      "price": 26390.0,
+      "status": "bear",
+      "statusText": "Taken 5:20a"
+    },
+    {
       "name": "Overnight low",
-      "price": 25638.25,
+      "price": 26247.25,
       "status": "unk",
       "statusText": "Session extreme"
     },
     {
       "name": "Prior day low (PDL)",
-      "price": 25881.5,
-      "status": "bear",
-      "statusText": "Respected 6:32p, then taken 6:45p"
+      "price": 25638.25,
+      "status": "unk",
+      "statusText": "Not reached"
     }
   ],
   "note": "Yahoo NQ=F continuous contract, 1-minute bars, a few minutes delayed. Taken = a 5-min close through the level. Respected = touched (within 5 pts) and reversed 40+ pts without a 5-min close through. Times are ET."
