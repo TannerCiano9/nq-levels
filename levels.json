@@ -1,58 +1,58 @@
 {
   "symbol": "NQ=F",
-  "generated_at": "2026-12-14T07:45-05:00",
-  "trading_date": "2026-12-14",
-  "prior_session_date": "2026-12-11",
-  "last": 26327.75,
-  "prior_close": 26322.5,
-  "prior_day_equilibrium": 26079.5,
-  "zone_vs_prior_day": "premium",
+  "generated_at": "2026-12-15T07:06-05:00",
+  "trading_date": "2026-12-15",
+  "prior_session_date": "2026-12-14",
+  "last": 26386.0,
+  "prior_close": 26367.25,
+  "prior_day_equilibrium": 26473.38,
+  "zone_vs_prior_day": "discount",
   "levels": [
     {
       "name": "Prior day high (PDH)",
-      "price": 26520.75,
-      "status": "bear",
-      "statusText": "Respected 8:05p, then taken 8:25p"
+      "price": 26767.5,
+      "status": "unk",
+      "statusText": "Not reached"
     },
     {
       "name": "Overnight high",
-      "price": 26560.0,
+      "price": 26524.0,
       "status": "unk",
       "statusText": "Session extreme"
     },
     {
       "name": "London high",
-      "price": 26560.0,
+      "price": 26524.0,
       "status": "unk",
       "statusText": "Not reached"
     },
     {
       "name": "Asia high",
-      "price": 26537.0,
+      "price": 26441.75,
       "status": "bear",
-      "statusText": "Taken 3:05a"
+      "statusText": "Respected 10:12p, then taken 12:10a"
     },
     {
       "name": "Asia low",
-      "price": 26329.25,
-      "status": "bear",
-      "statusText": "Taken 5:25a"
+      "price": 26253.0,
+      "status": "bull",
+      "statusText": "Respected 9:11p"
     },
     {
       "name": "London low",
-      "price": 26390.0,
+      "price": 26375.75,
       "status": "bear",
-      "statusText": "Taken 5:20a"
+      "statusText": "Taken 5:15a"
     },
     {
       "name": "Overnight low",
-      "price": 26247.25,
+      "price": 26247.0,
       "status": "unk",
       "statusText": "Session extreme"
     },
     {
       "name": "Prior day low (PDL)",
-      "price": 25638.25,
+      "price": 26179.25,
       "status": "unk",
       "statusText": "Not reached"
     }
