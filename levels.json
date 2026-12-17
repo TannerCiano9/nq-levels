@@ -1,60 +1,60 @@
 {
   "symbol": "NQ=F",
-  "generated_at": "2026-12-16T06:46-05:00",
-  "trading_date": "2026-12-16",
-  "prior_session_date": "2026-12-15",
-  "last": 26296.25,
-  "prior_close": 26055.25,
-  "prior_day_equilibrium": 26290.0,
+  "generated_at": "2026-12-17T06:16-05:00",
+  "trading_date": "2026-12-17",
+  "prior_session_date": "2026-12-16",
+  "last": 27032.0,
+  "prior_close": 26564.0,
+  "prior_day_equilibrium": 26228.88,
   "zone_vs_prior_day": "premium",
   "levels": [
     {
       "name": "Prior day high (PDH)",
-      "price": 26579.0,
-      "status": "unk",
-      "statusText": "Not reached"
+      "price": 26646.25,
+      "status": "bear",
+      "statusText": "Respected 6:10p, then taken 8:45p"
     },
     {
       "name": "Overnight high",
-      "price": 26363.0,
+      "price": 27054.0,
       "status": "unk",
       "statusText": "Session extreme"
     },
     {
       "name": "London high",
-      "price": 26345.0,
+      "price": 27054.0,
       "status": "unk",
       "statusText": "Not reached"
     },
     {
       "name": "Asia high",
-      "price": 26138.0,
+      "price": 26704.75,
       "status": "bear",
-      "statusText": "Taken 9:55p"
+      "statusText": "Taken 9:10p"
     },
     {
       "name": "Asia low",
-      "price": 25811.5,
+      "price": 26500.5,
       "status": "unk",
       "statusText": "Not reached"
     },
     {
       "name": "London low",
-      "price": 26231.5,
-      "status": "bear",
-      "statusText": "Taken 5:30a"
+      "price": 26803.25,
+      "status": "unk",
+      "statusText": "Not reached"
     },
     {
       "name": "Overnight low",
-      "price": 25811.5,
+      "price": 26500.5,
       "status": "unk",
       "statusText": "Session extreme"
     },
     {
       "name": "Prior day low (PDL)",
-      "price": 26001.0,
-      "status": "bear",
-      "statusText": "Taken 6:35p"
+      "price": 25811.5,
+      "status": "unk",
+      "statusText": "Not reached"
     }
   ],
   "note": "Yahoo NQ=F continuous contract, 1-minute bars, a few minutes delayed. Taken = a 5-min close through the level. Respected = touched (within 5 pts) and reversed 40+ pts without a 5-min close through. Times are ET."
