@@ -1,9 +1,9 @@
 {
   "symbol": "NQ=F",
-  "generated_at": "2026-12-18T11:29-05:00",
+  "generated_at": "2026-12-18T11:43-05:00",
   "trading_date": "2026-12-18",
   "prior_session_date": "2026-12-17",
-  "last": 27935.5,
+  "last": 27980.0,
   "prior_close": 27545.25,
   "prior_day_equilibrium": 27112.38,
   "zone_vs_prior_day": "premium",
@@ -16,7 +16,7 @@
     },
     {
       "name": "Overnight high",
-      "price": 27978.0,
+      "price": 27989.5,
       "status": "unk",
       "statusText": "Session extreme"
     },
@@ -28,9 +28,9 @@
     },
     {
       "name": "Asia high",
-      "price": 27522.0,
+      "price": 27547.0,
       "status": "bear",
-      "statusText": "Taken 3:50a"
+      "statusText": "Taken 4:25a"
     },
     {
       "name": "Asia low",
