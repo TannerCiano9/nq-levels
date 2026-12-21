@@ -1,58 +1,58 @@
 {
   "symbol": "NQ=F",
-  "generated_at": "2026-12-18T11:43-05:00",
-  "trading_date": "2026-12-18",
-  "prior_session_date": "2026-12-17",
-  "last": 27980.0,
-  "prior_close": 27545.25,
-  "prior_day_equilibrium": 27112.38,
+  "generated_at": "2026-12-21T14:57-05:00",
+  "trading_date": "2026-12-21",
+  "prior_session_date": "2026-12-18",
+  "last": 28101.25,
+  "prior_close": 28118.25,
+  "prior_day_equilibrium": 27762.12,
   "zone_vs_prior_day": "premium",
   "levels": [
     {
       "name": "Prior day high (PDH)",
-      "price": 27724.25,
+      "price": 28153.25,
       "status": "bear",
-      "statusText": "Respected 9:48a, then taken 10:25a"
+      "statusText": "Taken 6:15p"
     },
     {
       "name": "Overnight high",
-      "price": 27989.5,
+      "price": 28342.25,
       "status": "unk",
       "statusText": "Session extreme"
     },
     {
       "name": "London high",
-      "price": 27576.25,
-      "status": "bear",
-      "statusText": "Taken 7:00a"
-    },
-    {
-      "name": "Asia high",
-      "price": 27547.0,
-      "status": "bear",
-      "statusText": "Taken 4:25a"
-    },
-    {
-      "name": "Asia low",
-      "price": 27398.25,
-      "status": "bear",
-      "statusText": "Taken 9:40p"
-    },
-    {
-      "name": "London low",
-      "price": 27388.75,
+      "price": 28342.25,
       "status": "unk",
       "statusText": "Not reached"
     },
     {
+      "name": "Asia high",
+      "price": 28204.5,
+      "status": "bear",
+      "statusText": "Taken 10:10p"
+    },
+    {
+      "name": "Asia low",
+      "price": 27988.75,
+      "status": "bull",
+      "statusText": "Respected 10:03a"
+    },
+    {
+      "name": "London low",
+      "price": 28260.75,
+      "status": "bear",
+      "statusText": "Respected 6:13a, then taken 7:10a"
+    },
+    {
       "name": "Overnight low",
-      "price": 27371.0,
+      "price": 27972.5,
       "status": "unk",
       "statusText": "Session extreme"
     },
     {
       "name": "Prior day low (PDL)",
-      "price": 26500.5,
+      "price": 27371.0,
       "status": "unk",
       "statusText": "Not reached"
     }
