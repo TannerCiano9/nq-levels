@@ -1,60 +1,60 @@
 {
   "symbol": "NQ=F",
-  "generated_at": "2026-12-22T12:56-05:00",
-  "trading_date": "2026-12-22",
-  "prior_session_date": "2026-12-21",
-  "last": 27662.5,
-  "prior_close": 28171.0,
-  "prior_day_equilibrium": 28157.38,
-  "zone_vs_prior_day": "discount",
+  "generated_at": "2026-12-23T12:33-05:00",
+  "trading_date": "2026-12-23",
+  "prior_session_date": "2026-12-22",
+  "last": 27952.0,
+  "prior_close": 27882.25,
+  "prior_day_equilibrium": 27927.88,
+  "zone_vs_prior_day": "premium",
   "levels": [
     {
       "name": "Prior day high (PDH)",
-      "price": 28342.25,
+      "price": 28278.0,
       "status": "unk",
       "statusText": "Not reached"
     },
     {
       "name": "Overnight high",
-      "price": 28278.0,
+      "price": 28004.5,
       "status": "unk",
       "statusText": "Session extreme"
     },
     {
       "name": "London high",
-      "price": 27987.0,
-      "status": "unk",
-      "statusText": "Not reached"
+      "price": 27875.25,
+      "status": "bear",
+      "statusText": "Respected 9:40a, then taken 9:45a"
     },
     {
       "name": "Asia high",
-      "price": 28278.0,
+      "price": 27936.25,
+      "status": "bear",
+      "statusText": "Taken 9:45a"
+    },
+    {
+      "name": "Asia low",
+      "price": 27710.5,
+      "status": "bear",
+      "statusText": "Taken 9:10p"
+    },
+    {
+      "name": "London low",
+      "price": 27687.5,
       "status": "unk",
       "statusText": "Not reached"
     },
     {
-      "name": "Asia low",
-      "price": 28091.5,
-      "status": "bear",
-      "statusText": "Taken 11:05p"
-    },
-    {
-      "name": "London low",
-      "price": 27855.0,
-      "status": "bear",
-      "statusText": "Taken 5:10a"
-    },
-    {
       "name": "Overnight low",
-      "price": 27577.75,
+      "price": 27585.0,
       "status": "unk",
       "statusText": "Session extreme"
     },
     {
       "name": "Prior day low (PDL)",
-      "price": 27972.5,
-      "status": "bear",
-      "statusText": "Taken 2:05a"
+      "price": 27577.75,
+      "status": "unk",
+      "statusText": "Not reached"
     }
   ],
   "note": "Yahoo NQ=F continuous contract, 1-minute bars, a few minutes delayed. Taken = a 5-min close through the level. Respected = touched (within 5 pts) and reversed 40+ pts without a 5-min close through. Times are ET."
