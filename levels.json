@@ -1,24 +1,24 @@
 {
   "symbol": "NQ=F",
-  "generated_at": "2026-12-24T12:40-05:00",
-  "trading_date": "2026-12-24",
-  "prior_session_date": "2026-12-23",
-  "last": 28330.0,
-  "prior_close": 28198.5,
-  "prior_day_equilibrium": 27895.0,
-  "zone_vs_prior_day": "premium",
+  "generated_at": "2026-12-25T12:23-05:00",
+  "trading_date": "2026-12-25",
+  "prior_session_date": "2026-12-24",
+  "last": null,
+  "prior_close": 28277.0,
+  "prior_day_equilibrium": 28223.62,
+  "zone_vs_prior_day": null,
   "levels": [
     {
       "name": "Prior day high (PDH)",
-      "price": 28205.0,
-      "status": "bear",
-      "statusText": "Taken 6:10p"
+      "price": 28389.5,
+      "status": "unk",
+      "statusText": "Not reached"
     },
     {
       "name": "Overnight high",
-      "price": 28389.5,
+      "price": null,
       "status": "unk",
-      "statusText": "Session extreme"
+      "statusText": "Check chart"
     },
     {
       "name": "London high",
@@ -28,15 +28,15 @@
     },
     {
       "name": "Asia high",
-      "price": 28257.25,
-      "status": "bear",
-      "statusText": "Taken 9:35a"
+      "price": null,
+      "status": "unk",
+      "statusText": "Check chart"
     },
     {
       "name": "Asia low",
-      "price": 28057.75,
+      "price": null,
       "status": "unk",
-      "statusText": "Not reached"
+      "statusText": "Check chart"
     },
     {
       "name": "London low",
@@ -46,13 +46,13 @@
     },
     {
       "name": "Overnight low",
-      "price": 28057.75,
+      "price": null,
       "status": "unk",
-      "statusText": "Session extreme"
+      "statusText": "Check chart"
     },
     {
       "name": "Prior day low (PDL)",
-      "price": 27585.0,
+      "price": 28057.75,
       "status": "unk",
       "statusText": "Not reached"
     }
