@@ -1,12 +1,12 @@
 {
   "symbol": "NQ=F",
-  "generated_at": "2026-12-25T12:38-05:00",
-  "trading_date": "2026-12-25",
+  "generated_at": "2026-12-28T16:08-05:00",
+  "trading_date": "2026-12-28",
   "prior_session_date": "2026-12-24",
-  "last": null,
+  "last": 28207.0,
   "prior_close": 28277.0,
   "prior_day_equilibrium": 28223.62,
-  "zone_vs_prior_day": null,
+  "zone_vs_prior_day": "discount",
   "levels": [
     {
       "name": "Prior day high (PDH)",
@@ -16,45 +16,45 @@
     },
     {
       "name": "Overnight high",
-      "price": null,
+      "price": 28283.0,
       "status": "unk",
-      "statusText": "Check chart"
+      "statusText": "Session extreme"
     },
     {
       "name": "London high",
-      "price": null,
-      "status": "unk",
-      "statusText": "Check chart"
+      "price": 28077.0,
+      "status": "bear",
+      "statusText": "Respected 8:35a, then taken 9:00a"
     },
     {
       "name": "Asia high",
-      "price": null,
+      "price": 28283.0,
       "status": "unk",
-      "statusText": "Check chart"
+      "statusText": "Not reached"
     },
     {
       "name": "Asia low",
-      "price": null,
-      "status": "unk",
-      "statusText": "Check chart"
+      "price": 27996.5,
+      "status": "bear",
+      "statusText": "Taken 2:15a"
     },
     {
       "name": "London low",
-      "price": null,
+      "price": 27861.0,
       "status": "unk",
-      "statusText": "Check chart"
+      "statusText": "Not reached"
     },
     {
       "name": "Overnight low",
-      "price": null,
+      "price": 27861.0,
       "status": "unk",
-      "statusText": "Check chart"
+      "statusText": "Session extreme"
     },
     {
       "name": "Prior day low (PDL)",
       "price": 28057.75,
-      "status": "unk",
-      "statusText": "Not reached"
+      "status": "bear",
+      "statusText": "Respected 6:35p, then taken 8:30p"
     }
   ],
   "note": "Yahoo NQ=F continuous contract, 1-minute bars, a few minutes delayed. Taken = a 5-min close through the level. Respected = touched (within 5 pts) and reversed 40+ pts without a 5-min close through. Times are ET."
