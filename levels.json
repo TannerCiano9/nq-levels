@@ -1,12 +1,12 @@
 {
   "symbol": "NQ=F",
-  "generated_at": "2026-12-29T13:17-05:00",
+  "generated_at": "2026-12-29T13:45-05:00",
   "trading_date": "2026-12-29",
   "prior_session_date": "2026-12-28",
-  "last": 28073.75,
+  "last": 28016.25,
   "prior_close": 28201.0,
   "prior_day_equilibrium": 28072.0,
-  "zone_vs_prior_day": "premium",
+  "zone_vs_prior_day": "discount",
   "levels": [
     {
       "name": "Prior day high (PDH)",
@@ -46,7 +46,7 @@
     },
     {
       "name": "Overnight low",
-      "price": 28047.75,
+      "price": 27995.0,
       "status": "unk",
       "statusText": "Session extreme"
     },
