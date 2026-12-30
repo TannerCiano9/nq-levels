@@ -1,61 +1,7 @@
 {
   "symbol": "NQ=F",
-  "generated_at": "2026-12-29T13:45-05:00",
-  "trading_date": "2026-12-29",
-  "prior_session_date": "2026-12-28",
-  "last": 28016.25,
-  "prior_close": 28201.0,
-  "prior_day_equilibrium": 28072.0,
-  "zone_vs_prior_day": "discount",
-  "levels": [
-    {
-      "name": "Prior day high (PDH)",
-      "price": 28283.0,
-      "status": "unk",
-      "statusText": "Not reached"
-    },
-    {
-      "name": "Overnight high",
-      "price": 28262.25,
-      "status": "unk",
-      "statusText": "Session extreme"
-    },
-    {
-      "name": "London high",
-      "price": 28262.25,
-      "status": "unk",
-      "statusText": "Not reached"
-    },
-    {
-      "name": "Asia high",
-      "price": 28238.5,
-      "status": "bear",
-      "statusText": "Taken 10:25p"
-    },
-    {
-      "name": "Asia low",
-      "price": 28130.25,
-      "status": "bear",
-      "statusText": "Taken 4:45a"
-    },
-    {
-      "name": "London low",
-      "price": 28106.25,
-      "status": "bear",
-      "statusText": "Taken 5:10a"
-    },
-    {
-      "name": "Overnight low",
-      "price": 27995.0,
-      "status": "unk",
-      "statusText": "Session extreme"
-    },
-    {
-      "name": "Prior day low (PDL)",
-      "price": 27861.0,
-      "status": "unk",
-      "statusText": "Not reached"
-    }
-  ],
-  "note": "Yahoo NQ=F continuous contract, 1-minute bars, a few minutes delayed. Taken = a 5-min close through the level. Respected = touched (within 5 pts) and reversed 40+ pts without a 5-min close through. Times are ET."
+  "generated_at": "2026-12-30T17:18-05:00",
+  "trading_date": "2026-12-30",
+  "error": "No data returned for NQ=F",
+  "levels": []
 }
